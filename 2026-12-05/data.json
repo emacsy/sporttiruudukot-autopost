@@ -1,0 +1,334 @@
+[
+  {
+    "id": "liiga",
+    "name": "Liigaruudukko",
+    "url": "https://sporttiruudukot.fi/liiga/",
+    "dateText": "#14 · 05.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "ÄSS",
+        "c1": "#C8102E",
+        "c2": "#111",
+        "c3": "#fff",
+        "label": "Ässät"
+      },
+      {
+        "team": true,
+        "abbr": "KOO",
+        "c1": "#E35205",
+        "c2": "#1A1A1A",
+        "c3": "#fff",
+        "label": "KooKoo"
+      },
+      {
+        "team": true,
+        "abbr": "KAL",
+        "c1": "#FFD200",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "KalPa"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "SPO",
+        "c1": "#C8102E",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Sport"
+      },
+      {
+        "team": false,
+        "label": "300+ pistettä",
+        "sub": "uralla, runkosarja"
+      },
+      {
+        "team": true,
+        "abbr": "PEL",
+        "c1": "#009ADE",
+        "c2": "#0B2545",
+        "c3": "#fff",
+        "label": "Pelicans"
+      }
+    ]
+  },
+  {
+    "id": "nhl",
+    "name": "NHL-ruudukko",
+    "url": "https://sporttiruudukot.fi/nhl/",
+    "dateText": "#14 · 05.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "WSH",
+        "c1": "#041E42",
+        "c2": "#C8102E",
+        "c3": "#fff",
+        "label": "Capitals"
+      },
+      {
+        "team": true,
+        "abbr": "VAN",
+        "c1": "#00205B",
+        "c2": "#00843D",
+        "c3": "#fff",
+        "label": "Canucks"
+      },
+      {
+        "team": true,
+        "abbr": "NYR",
+        "c1": "#0038A8",
+        "c2": "#CE1126",
+        "c3": "#fff",
+        "label": "Rangers"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "CBJ",
+        "c1": "#002654",
+        "c2": "#CE1126",
+        "c3": "#fff",
+        "label": "Jackets"
+      },
+      {
+        "team": false,
+        "label": "Sentteri",
+        "sub": "pääpelipaikka C"
+      },
+      {
+        "team": true,
+        "abbr": "NSH",
+        "c1": "#FFB81C",
+        "c2": "#041E42",
+        "c3": "#041E42",
+        "label": "Predators"
+      }
+    ]
+  },
+  {
+    "id": "nba",
+    "name": "NBA-ruudukko",
+    "url": "https://sporttiruudukot.fi/nba/",
+    "dateText": "#14 · 05.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "LAC",
+        "c1": "#C8102E",
+        "c2": "#1D428A",
+        "c3": "#fff",
+        "label": "Clippers"
+      },
+      {
+        "team": true,
+        "abbr": "ATL",
+        "c1": "#E03A3E",
+        "c2": "#C1D32F",
+        "c3": "#fff",
+        "label": "Hawks"
+      },
+      {
+        "team": true,
+        "abbr": "HOU",
+        "c1": "#CE1141",
+        "c2": "#C4CED4",
+        "c3": "#fff",
+        "label": "Rockets"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "CHA",
+        "c1": "#1D1160",
+        "c2": "#00788C",
+        "c3": "#fff",
+        "label": "Hornets"
+      },
+      {
+        "team": false,
+        "label": "Pelintekijä",
+        "sub": "pääpelipaikka PG"
+      },
+      {
+        "team": true,
+        "abbr": "MIN",
+        "c1": "#0C2340",
+        "c2": "#78BE20",
+        "c3": "#fff",
+        "label": "T-Wolves"
+      }
+    ]
+  },
+  {
+    "id": "premier",
+    "name": "Premier-ruudukko",
+    "url": "https://sporttiruudukot.fi/premier/",
+    "tag": "valioliiga",
+    "dateText": "#14 · 05.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "WES",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "West Brom"
+      },
+      {
+        "team": true,
+        "abbr": "WHU",
+        "c1": "#7A263A",
+        "c2": "#1BB1E7",
+        "c3": "#fff",
+        "label": "West Ham"
+      },
+      {
+        "team": true,
+        "abbr": "NEW",
+        "c1": "#111",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Newcastle"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "SUN",
+        "c1": "#EB172B",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Sunderland"
+      },
+      {
+        "team": false,
+        "label": "300+ ottelua",
+        "sub": "uralla"
+      },
+      {
+        "team": true,
+        "abbr": "BLA",
+        "c1": "#009EE0",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Blackburn"
+      }
+    ]
+  },
+  {
+    "id": "veikkaus",
+    "name": "Veikkausruudukko",
+    "url": "https://sporttiruudukot.fi/veikkaus/",
+    "tag": "veikkausliiga",
+    "dateText": "#14 · 05.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "IFK",
+        "c1": "#007A3D",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "IFK Mariehamn"
+      },
+      {
+        "team": true,
+        "abbr": "KUP",
+        "c1": "#FFD200",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "KuPS"
+      },
+      {
+        "team": true,
+        "abbr": "ROP",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "RoPS"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "KOO",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "FC KooTeePee"
+      },
+      {
+        "team": false,
+        "label": "Hyökkääjä",
+        "sub": "pääpelipaikka"
+      },
+      {
+        "team": true,
+        "abbr": "HIF",
+        "c1": "#D2122E",
+        "c2": "#0B2545",
+        "c3": "#fff",
+        "label": "HIFK"
+      }
+    ]
+  },
+  {
+    "id": "mlb",
+    "name": "MLB-ruudukko",
+    "url": "https://sporttiruudukot.fi/mlb/",
+    "dateText": "#14 · 05.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "MIL",
+        "c1": "#12284B",
+        "c2": "#FFC52F",
+        "c3": "#FFC52F",
+        "label": "Brewers"
+      },
+      {
+        "team": true,
+        "abbr": "STL",
+        "c1": "#C41E3A",
+        "c2": "#0C2340",
+        "c3": "#fff",
+        "label": "Cardinals"
+      },
+      {
+        "team": true,
+        "abbr": "SD",
+        "c1": "#2F241D",
+        "c2": "#FFC425",
+        "c3": "#FFC425",
+        "label": "Padres"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "MIA",
+        "c1": "#00A3E0",
+        "c2": "#EF3340",
+        "c3": "#111",
+        "label": "Marlins"
+      },
+      {
+        "team": false,
+        "label": "Ulko­maalainen",
+        "sub": "syntynyt USA:n ulkopuolella"
+      },
+      {
+        "team": true,
+        "abbr": "NYY",
+        "c1": "#0C2340",
+        "c2": "#C4CED3",
+        "c3": "#fff",
+        "label": "Yankees"
+      }
+    ]
+  }
+]
