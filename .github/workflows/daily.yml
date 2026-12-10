@@ -1,18 +1,10 @@
 name: Päivän ruudukot
 
 on:
-  schedule:
-    # Kolme yritystä joka aamu (UTC): 05.07, 06.07 ja 07.07, eli talviaikana 7.07, 8.07 ja 9.07
-    # Suomen aikaa (kesäaikana tuntia myöhemmin). GitHub jättää ajastettuja ajoja joskus väliin;
-    # myöhemmät yritykset ohitetaan automaattisesti, jos päivän postaus on jo tehty.
-    - cron: "7 5 * * *"
-    - cron: "37 5 * * *"
-    - cron: "7 6 * * *"
-    - cron: "37 6 * * *"
-    - cron: "7 7 * * *"
-    - cron: "37 8 * * *"
-  # Ulkoinen ajastin (esim. cron-job.org) käynnistää ajon luotettavammin kuin GitHubin oma cron:
+  # Päivittäinen ajo käynnistetään ulkoisesta ajastimesta (cron-job.org, klo 07:05 Suomen aikaa):
   # POST https://api.github.com/repos/<omistaja>/<repo>/dispatches  {"event_type":"daily"}
+  # GitHubin omaa schedule-ajastusta ei käytetä: sen ajot myöhästyivät jopa 18 tuntia, ja
+  # puolenyön jälkeen osuneet ajot julkaisivat seuraavan päivän postauksen yöllä.
   repository_dispatch:
     types: [daily]
   workflow_dispatch:
@@ -44,7 +36,7 @@ permissions:
   contents: write   # kuvat tallennetaan kuvat-haaraan, josta Instagram hakee ne
 
 jobs:
-  # Automaattisissa ajoissa (cron ja ulkoinen ajastin) tarkistetaan ensin, onko päivän kuvat
+  # Automaattisissa ajoissa (ulkoinen ajastin) tarkistetaan ensin, onko päivän kuvat
   # jo tehty (kuvat-haarassa). Käsin käynnistetty ajo tehdään aina.
   check:
     runs-on: ubuntu-latest
