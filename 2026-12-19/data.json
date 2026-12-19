@@ -1,0 +1,334 @@
+[
+  {
+    "id": "liiga",
+    "name": "Liigaruudukko",
+    "url": "https://sporttiruudukot.fi/liiga/",
+    "dateText": "#28 · 19.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "TPS",
+        "c1": "#fff",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "TPS"
+      },
+      {
+        "team": true,
+        "abbr": "JUK",
+        "c1": "#0E2A5C",
+        "c2": "#F2C200",
+        "c3": "#fff",
+        "label": "Jukurit"
+      },
+      {
+        "team": true,
+        "abbr": "LUK",
+        "c1": "#0A2D6E",
+        "c2": "#E31B23",
+        "c3": "#fff",
+        "label": "Lukko"
+      }
+    ],
+    "rows": [
+      {
+        "team": false,
+        "label": "50+ pistettä",
+        "sub": "yhdellä kaudella"
+      },
+      {
+        "team": true,
+        "abbr": "KÄR",
+        "c1": "#111",
+        "c2": "#FFC20E",
+        "c3": "#FFC20E",
+        "label": "Kärpät"
+      },
+      {
+        "team": true,
+        "abbr": "PEL",
+        "c1": "#009ADE",
+        "c2": "#0B2545",
+        "c3": "#fff",
+        "label": "Pelicans"
+      }
+    ]
+  },
+  {
+    "id": "nhl",
+    "name": "NHL-ruudukko",
+    "url": "https://sporttiruudukot.fi/nhl/",
+    "dateText": "#28 · 19.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "NSH",
+        "c1": "#FFB81C",
+        "c2": "#041E42",
+        "c3": "#041E42",
+        "label": "Predators"
+      },
+      {
+        "team": true,
+        "abbr": "NJD",
+        "c1": "#CE1126",
+        "c2": "#111",
+        "c3": "#fff",
+        "label": "Devils"
+      },
+      {
+        "team": true,
+        "abbr": "DET",
+        "c1": "#CE1126",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Red Wings"
+      }
+    ],
+    "rows": [
+      {
+        "team": false,
+        "label": "Ruotsalainen",
+        "sub": "syntynyt Ruotsissa"
+      },
+      {
+        "team": true,
+        "abbr": "NYR",
+        "c1": "#0038A8",
+        "c2": "#CE1126",
+        "c3": "#fff",
+        "label": "Rangers"
+      },
+      {
+        "team": true,
+        "abbr": "BUF",
+        "c1": "#003087",
+        "c2": "#FFB81C",
+        "c3": "#FFB81C",
+        "label": "Sabres"
+      }
+    ]
+  },
+  {
+    "id": "nba",
+    "name": "NBA-ruudukko",
+    "url": "https://sporttiruudukot.fi/nba/",
+    "dateText": "#28 · 19.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "MIN",
+        "c1": "#0C2340",
+        "c2": "#78BE20",
+        "c3": "#fff",
+        "label": "T-Wolves"
+      },
+      {
+        "team": true,
+        "abbr": "UTA",
+        "c1": "#002B5C",
+        "c2": "#F9A01B",
+        "c3": "#F9A01B",
+        "label": "Jazz"
+      },
+      {
+        "team": true,
+        "abbr": "SAS",
+        "c1": "#C4CED4",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "Spurs"
+      }
+    ],
+    "rows": [
+      {
+        "team": false,
+        "label": "Pelannut 2026–27",
+        "sub": "viimeisin kausi"
+      },
+      {
+        "team": true,
+        "abbr": "HOU",
+        "c1": "#CE1141",
+        "c2": "#C4CED4",
+        "c3": "#fff",
+        "label": "Rockets"
+      },
+      {
+        "team": true,
+        "abbr": "OKC",
+        "c1": "#007AC1",
+        "c2": "#EF3B24",
+        "c3": "#fff",
+        "label": "Thunder"
+      }
+    ]
+  },
+  {
+    "id": "premier",
+    "name": "Premier-ruudukko",
+    "url": "https://sporttiruudukot.fi/premier/",
+    "tag": "valioliiga",
+    "dateText": "#28 · 19.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "MID",
+        "c1": "#E21A23",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Middlesbrough"
+      },
+      {
+        "team": true,
+        "abbr": "MUN",
+        "c1": "#DA291C",
+        "c2": "#111",
+        "c3": "#FBE122",
+        "label": "Man Utd"
+      },
+      {
+        "team": true,
+        "abbr": "FUL",
+        "c1": "#fff",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "Fulham"
+      }
+    ],
+    "rows": [
+      {
+        "team": false,
+        "label": "Mestari",
+        "sub": "pelasi mestari­seurassa"
+      },
+      {
+        "team": true,
+        "abbr": "SOU",
+        "c1": "#D71920",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Southampton"
+      },
+      {
+        "team": true,
+        "abbr": "BLA",
+        "c1": "#009EE0",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Blackburn"
+      }
+    ]
+  },
+  {
+    "id": "veikkaus",
+    "name": "Veikkausruudukko",
+    "url": "https://sporttiruudukot.fi/veikkaus/",
+    "tag": "veikkausliiga",
+    "dateText": "#28 · 19.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "ILV",
+        "c1": "#00843D",
+        "c2": "#FFD100",
+        "c3": "#FFD100",
+        "label": "Ilves"
+      },
+      {
+        "team": true,
+        "abbr": "MYP",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "MyPa"
+      },
+      {
+        "team": true,
+        "abbr": "TPS",
+        "c1": "#fff",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "TPS"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "TAM",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "Tampere United"
+      },
+      {
+        "team": false,
+        "label": "150+ ottelua",
+        "sub": "uralla"
+      },
+      {
+        "team": true,
+        "abbr": "HAK",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "FC Haka"
+      }
+    ]
+  },
+  {
+    "id": "mlb",
+    "name": "MLB-ruudukko",
+    "url": "https://sporttiruudukot.fi/mlb/",
+    "dateText": "#28 · 19.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "NYY",
+        "c1": "#0C2340",
+        "c2": "#C4CED3",
+        "c3": "#fff",
+        "label": "Yankees"
+      },
+      {
+        "team": true,
+        "abbr": "CHC",
+        "c1": "#0E3386",
+        "c2": "#CC3433",
+        "c3": "#fff",
+        "label": "Cubs"
+      },
+      {
+        "team": true,
+        "abbr": "PHI",
+        "c1": "#E81828",
+        "c2": "#002D72",
+        "c3": "#fff",
+        "label": "Phillies"
+      }
+    ],
+    "rows": [
+      {
+        "team": false,
+        "label": "40+ torjuntaa",
+        "sub": "yhdellä kaudella (saves)"
+      },
+      {
+        "team": true,
+        "abbr": "SD",
+        "c1": "#2F241D",
+        "c2": "#FFC425",
+        "c3": "#FFC425",
+        "label": "Padres"
+      },
+      {
+        "team": true,
+        "abbr": "TEX",
+        "c1": "#003278",
+        "c2": "#C0111F",
+        "c3": "#fff",
+        "label": "Rangers"
+      }
+    ]
+  }
+]
