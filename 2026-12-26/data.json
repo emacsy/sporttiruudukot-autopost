@@ -1,0 +1,340 @@
+[
+  {
+    "id": "liiga",
+    "name": "Liigaruudukko",
+    "url": "https://sporttiruudukot.fi/liiga/",
+    "dateText": "#35 · 26.12.2026",
+    "cols": [
+      {
+        "team": false,
+        "label": "Pelannut 2026–27",
+        "sub": "tällä kaudella"
+      },
+      {
+        "team": true,
+        "abbr": "JYP",
+        "c1": "#111",
+        "c2": "#D2002E",
+        "c3": "#fff",
+        "label": "JYP"
+      },
+      {
+        "team": true,
+        "abbr": "SPO",
+        "c1": "#C8102E",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Sport"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "TAP",
+        "c1": "#F58220",
+        "c2": "#0B3D91",
+        "c3": "#0B3D91",
+        "label": "Tappara"
+      },
+      {
+        "team": true,
+        "abbr": "IFK",
+        "c1": "#D2122E",
+        "c2": "#0B2545",
+        "c3": "#fff",
+        "label": "HIFK"
+      },
+      {
+        "team": true,
+        "abbr": "ILV",
+        "c1": "#00843D",
+        "c2": "#FFD100",
+        "c3": "#FFD100",
+        "label": "Ilves"
+      }
+    ]
+  },
+  {
+    "id": "nhl",
+    "name": "NHL-ruudukko",
+    "url": "https://sporttiruudukot.fi/nhl/",
+    "dateText": "#35 · 26.12.2026",
+    "cols": [
+      {
+        "team": false,
+        "label": "Puolustaja",
+        "sub": "pääpelipaikka D"
+      },
+      {
+        "team": true,
+        "abbr": "WSH",
+        "c1": "#041E42",
+        "c2": "#C8102E",
+        "c3": "#fff",
+        "label": "Capitals"
+      },
+      {
+        "team": true,
+        "abbr": "TBL",
+        "c1": "#002868",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Lightning"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "FLA",
+        "c1": "#041E42",
+        "c2": "#C8102E",
+        "c3": "#B9975B",
+        "label": "Panthers"
+      },
+      {
+        "team": true,
+        "abbr": "COL",
+        "c1": "#6F263D",
+        "c2": "#236192",
+        "c3": "#fff",
+        "label": "Avalanche"
+      },
+      {
+        "team": true,
+        "abbr": "BOS",
+        "c1": "#111",
+        "c2": "#FFB81C",
+        "c3": "#FFB81C",
+        "label": "Bruins"
+      }
+    ]
+  },
+  {
+    "id": "nba",
+    "name": "NBA-ruudukko",
+    "url": "https://sporttiruudukot.fi/nba/",
+    "dateText": "#35 · 26.12.2026",
+    "cols": [
+      {
+        "team": false,
+        "label": "Sentteri",
+        "sub": "pääpelipaikka C"
+      },
+      {
+        "team": true,
+        "abbr": "LAC",
+        "c1": "#C8102E",
+        "c2": "#1D428A",
+        "c3": "#fff",
+        "label": "Clippers"
+      },
+      {
+        "team": true,
+        "abbr": "WAS",
+        "c1": "#002B5C",
+        "c2": "#E31837",
+        "c3": "#fff",
+        "label": "Wizards"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "ORL",
+        "c1": "#0077C0",
+        "c2": "#C4CED4",
+        "c3": "#fff",
+        "label": "Magic"
+      },
+      {
+        "team": true,
+        "abbr": "PHI",
+        "c1": "#006BB6",
+        "c2": "#ED174C",
+        "c3": "#fff",
+        "label": "76ers"
+      },
+      {
+        "team": true,
+        "abbr": "CLE",
+        "c1": "#860038",
+        "c2": "#FDBB30",
+        "c3": "#FDBB30",
+        "label": "Cavaliers"
+      }
+    ]
+  },
+  {
+    "id": "premier",
+    "name": "Premier-ruudukko",
+    "url": "https://sporttiruudukot.fi/premier/",
+    "tag": "valioliiga",
+    "dateText": "#35 · 26.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "WES",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "West Brom"
+      },
+      {
+        "team": true,
+        "abbr": "BOL",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "Bolton"
+      },
+      {
+        "team": true,
+        "abbr": "WHU",
+        "c1": "#7A263A",
+        "c2": "#1BB1E7",
+        "c3": "#fff",
+        "label": "West Ham"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "SOU",
+        "c1": "#D71920",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Southampton"
+      },
+      {
+        "team": true,
+        "abbr": "EVE",
+        "c1": "#003399",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Everton"
+      },
+      {
+        "team": true,
+        "abbr": "CHE",
+        "c1": "#034694",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Chelsea"
+      }
+    ]
+  },
+  {
+    "id": "veikkaus",
+    "name": "Veikkausruudukko",
+    "url": "https://sporttiruudukot.fi/veikkaus/",
+    "tag": "veikkausliiga",
+    "dateText": "#35 · 26.12.2026",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "KOO",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "FC KooTeePee"
+      },
+      {
+        "team": true,
+        "abbr": "HIF",
+        "c1": "#D2122E",
+        "c2": "#0B2545",
+        "c3": "#fff",
+        "label": "HIFK"
+      },
+      {
+        "team": true,
+        "abbr": "JAR",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "FF Jaro"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "TPS",
+        "c1": "#fff",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "TPS"
+      },
+      {
+        "team": true,
+        "abbr": "INT",
+        "c1": "#111",
+        "c2": "#0057B8",
+        "c3": "#fff",
+        "label": "FC Inter"
+      },
+      {
+        "team": true,
+        "abbr": "HJK",
+        "c1": "#1E3F94",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "HJK"
+      }
+    ]
+  },
+  {
+    "id": "mlb",
+    "name": "MLB-ruudukko",
+    "url": "https://sporttiruudukot.fi/mlb/",
+    "dateText": "#35 · 26.12.2026",
+    "cols": [
+      {
+        "team": false,
+        "label": "Hall of Fame",
+        "sub": "Baseball Hall of Fame"
+      },
+      {
+        "team": true,
+        "abbr": "MIL",
+        "c1": "#12284B",
+        "c2": "#FFC52F",
+        "c3": "#FFC52F",
+        "label": "Brewers"
+      },
+      {
+        "team": true,
+        "abbr": "KC",
+        "c1": "#004687",
+        "c2": "#BD9B60",
+        "c3": "#fff",
+        "label": "Royals"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "CWS",
+        "c1": "#27251F",
+        "c2": "#C4CED4",
+        "c3": "#fff",
+        "label": "White Sox"
+      },
+      {
+        "team": true,
+        "abbr": "LAA",
+        "c1": "#BA0021",
+        "c2": "#003263",
+        "c3": "#fff",
+        "label": "Angels"
+      },
+      {
+        "team": true,
+        "abbr": "TOR",
+        "c1": "#134A8E",
+        "c2": "#E8291C",
+        "c3": "#fff",
+        "label": "Blue Jays"
+      }
+    ]
+  }
+]
