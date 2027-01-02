@@ -1,0 +1,337 @@
+[
+  {
+    "id": "liiga",
+    "name": "Liigaruudukko",
+    "url": "https://sporttiruudukot.fi/liiga/",
+    "dateText": "#42 · 02.01.2027",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "JUK",
+        "c1": "#0E2A5C",
+        "c2": "#F2C200",
+        "c3": "#fff",
+        "label": "Jukurit"
+      },
+      {
+        "team": true,
+        "abbr": "KES",
+        "c1": "#F26A21",
+        "c2": "#14213D",
+        "c3": "#14213D",
+        "label": "K-Espoo"
+      },
+      {
+        "team": true,
+        "abbr": "SAI",
+        "c1": "#FFE000",
+        "c2": "#1C1C1C",
+        "c3": "#1C1C1C",
+        "label": "SaiPa"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "SPO",
+        "c1": "#C8102E",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Sport"
+      },
+      {
+        "team": false,
+        "label": "100+ maalia",
+        "sub": "uralla, runkosarja"
+      },
+      {
+        "team": true,
+        "abbr": "KAL",
+        "c1": "#FFD200",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "KalPa"
+      }
+    ]
+  },
+  {
+    "id": "nhl",
+    "name": "NHL-ruudukko",
+    "url": "https://sporttiruudukot.fi/nhl/",
+    "dateText": "#42 · 02.01.2027",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "WSH",
+        "c1": "#041E42",
+        "c2": "#C8102E",
+        "c3": "#fff",
+        "label": "Capitals"
+      },
+      {
+        "team": true,
+        "abbr": "NYI",
+        "c1": "#00539B",
+        "c2": "#F47D30",
+        "c3": "#fff",
+        "label": "Islanders"
+      },
+      {
+        "team": true,
+        "abbr": "WPG",
+        "c1": "#041E42",
+        "c2": "#AC162C",
+        "c3": "#fff",
+        "label": "Jets"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "SJS",
+        "c1": "#006D75",
+        "c2": "#EA7200",
+        "c3": "#fff",
+        "label": "Sharks"
+      },
+      {
+        "team": false,
+        "label": "1 000+ ottelua",
+        "sub": "uralla"
+      },
+      {
+        "team": true,
+        "abbr": "PHI",
+        "c1": "#F74902",
+        "c2": "#111",
+        "c3": "#fff",
+        "label": "Flyers"
+      }
+    ]
+  },
+  {
+    "id": "nba",
+    "name": "NBA-ruudukko",
+    "url": "https://sporttiruudukot.fi/nba/",
+    "dateText": "#42 · 02.01.2027",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "ATL",
+        "c1": "#E03A3E",
+        "c2": "#C1D32F",
+        "c3": "#fff",
+        "label": "Hawks"
+      },
+      {
+        "team": true,
+        "abbr": "LAL",
+        "c1": "#552583",
+        "c2": "#FDB927",
+        "c3": "#FDB927",
+        "label": "Lakers"
+      },
+      {
+        "team": true,
+        "abbr": "POR",
+        "c1": "#E03A3E",
+        "c2": "#111",
+        "c3": "#fff",
+        "label": "Blazers"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "GSW",
+        "c1": "#1D428A",
+        "c2": "#FFC72C",
+        "c3": "#FFC72C",
+        "label": "Warriors"
+      },
+      {
+        "team": false,
+        "label": "1 000+ kolmosta",
+        "sub": "uralla"
+      },
+      {
+        "team": true,
+        "abbr": "NYK",
+        "c1": "#006BB6",
+        "c2": "#F58426",
+        "c3": "#fff",
+        "label": "Knicks"
+      }
+    ]
+  },
+  {
+    "id": "premier",
+    "name": "Premier-ruudukko",
+    "url": "https://sporttiruudukot.fi/premier/",
+    "tag": "valioliiga",
+    "dateText": "#42 · 02.01.2027",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "MUN",
+        "c1": "#DA291C",
+        "c2": "#111",
+        "c3": "#FBE122",
+        "label": "Man Utd"
+      },
+      {
+        "team": true,
+        "abbr": "NEW",
+        "c1": "#111",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "Newcastle"
+      },
+      {
+        "team": true,
+        "abbr": "LEI",
+        "c1": "#003090",
+        "c2": "#FDBE11",
+        "c3": "#fff",
+        "label": "Leicester"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "CRY",
+        "c1": "#1B458F",
+        "c2": "#C4122E",
+        "c3": "#fff",
+        "label": "Palace"
+      },
+      {
+        "team": false,
+        "label": "50+ maalia",
+        "sub": "uralla"
+      },
+      {
+        "team": true,
+        "abbr": "AVL",
+        "c1": "#670E36",
+        "c2": "#95BFE5",
+        "c3": "#95BFE5",
+        "label": "Aston Villa"
+      }
+    ]
+  },
+  {
+    "id": "veikkaus",
+    "name": "Veikkausruudukko",
+    "url": "https://sporttiruudukot.fi/veikkaus/",
+    "tag": "veikkausliiga",
+    "dateText": "#42 · 02.01.2027",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "MYP",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "MyPa"
+      },
+      {
+        "team": true,
+        "abbr": "HON",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "FC Honka"
+      },
+      {
+        "team": true,
+        "abbr": "JAR",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "FF Jaro"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "TPS",
+        "c1": "#fff",
+        "c2": "#111",
+        "c3": "#111",
+        "label": "TPS"
+      },
+      {
+        "team": true,
+        "abbr": "IFK",
+        "c1": "#007A3D",
+        "c2": "#fff",
+        "c3": "#fff",
+        "label": "IFK Mariehamn"
+      },
+      {
+        "team": true,
+        "abbr": "KOO",
+        "c1": "#5B6C7E",
+        "c2": "#2A3A4B",
+        "c3": "#fff",
+        "label": "FC KooTeePee"
+      }
+    ]
+  },
+  {
+    "id": "mlb",
+    "name": "MLB-ruudukko",
+    "url": "https://sporttiruudukot.fi/mlb/",
+    "dateText": "#42 · 02.01.2027",
+    "cols": [
+      {
+        "team": true,
+        "abbr": "STL",
+        "c1": "#C41E3A",
+        "c2": "#0C2340",
+        "c3": "#fff",
+        "label": "Cardinals"
+      },
+      {
+        "team": true,
+        "abbr": "CLE",
+        "c1": "#0C2340",
+        "c2": "#E31937",
+        "c3": "#fff",
+        "label": "Guardians"
+      },
+      {
+        "team": true,
+        "abbr": "BOS",
+        "c1": "#BD3039",
+        "c2": "#0C2340",
+        "c3": "#fff",
+        "label": "Red Sox"
+      }
+    ],
+    "rows": [
+      {
+        "team": true,
+        "abbr": "CIN",
+        "c1": "#C6011F",
+        "c2": "#111",
+        "c3": "#fff",
+        "label": "Reds"
+      },
+      {
+        "team": false,
+        "label": "40+ kunnaria",
+        "sub": "yhdellä kaudella"
+      },
+      {
+        "team": true,
+        "abbr": "SF",
+        "c1": "#FD5A1E",
+        "c2": "#27251F",
+        "c3": "#111",
+        "label": "Giants"
+      }
+    ]
+  }
+]
